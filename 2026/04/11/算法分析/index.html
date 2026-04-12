@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  
+  
+  <title>数据结构-笔记1 | Hexo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="算法分析1.时间复杂度计算时间复杂度若$ f(n) &#x3D; a_nn^m + a_{m-1}n^{m-1} + … + a_1n + a_0 $是一个m次多项式，则$ T(n) &#x3D; O(n^m) $&emsp;在计算算法时间复杂度时，可以忽略所有低次幂和高次幂的系数，这样可以简化算法分析，也体现出了增长率的含义。&emsp;时间复杂度等于每个语句执行时间 + 语句的执行次数，因为每">
+<meta property="og:type" content="article">
+<meta property="og:title" content="数据结构-笔记1">
+<meta property="og:url" content="http://example.com/2026/04/11/%E7%AE%97%E6%B3%95%E5%88%86%E6%9E%90/index.html">
+<meta property="og:site_name" content="Hexo">
+<meta property="og:description" content="算法分析1.时间复杂度计算时间复杂度若$ f(n) &#x3D; a_nn^m + a_{m-1}n^{m-1} + … + a_1n + a_0 $是一个m次多项式，则$ T(n) &#x3D; O(n^m) $&emsp;在计算算法时间复杂度时，可以忽略所有低次幂和高次幂的系数，这样可以简化算法分析，也体现出了增长率的含义。&emsp;时间复杂度等于每个语句执行时间 + 语句的执行次数，因为每">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-04-11T15:21:00.000Z">
+<meta property="article:modified_time" content="2026-04-12T03:13:52.913Z">
+<meta property="article:author" content="John Doe">
+<meta name="twitter:card" content="summary">
+  
+    <link rel="alternate" href="/atom.xml" title="Hexo" type="application/atom+xml">
+  
+  
+    <link rel="shortcut icon" href="/favicon.png">
+  
+  
+  
+<link rel="stylesheet" href="/css/style.css">
+
+  
+    
+<link rel="stylesheet" href="/fancybox/jquery.fancybox.min.css">
+
+  
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css">
+
+<meta name="generator" content="Hexo 8.1.1"></head>
+
+<body>
+  <div id="container">
+    <div id="wrap">
+      <header id="header">
+  <div id="banner"></div>
+  <div id="header-outer" class="outer">
+    <div id="header-title" class="inner">
+      <h1 id="logo-wrap">
+        <a href="/" id="logo">Hexo</a>
+      </h1>
+      
+    </div>
+    <div id="header-inner" class="inner">
+      <nav id="main-nav">
+        <a id="main-nav-toggle" class="nav-icon"><span class="fa fa-bars"></span></a>
+        
+          <a class="main-nav-link" href="/">Home</a>
+        
+          <a class="main-nav-link" href="/archives">Archives</a>
+        
+      </nav>
+      <nav id="sub-nav">
+        
+        
+          <a class="nav-icon" href="/atom.xml" title="RSS Feed"><span class="fa fa-rss"></span></a>
+        
+        <a class="nav-icon nav-search-btn" title="Search"><span class="fa fa-search"></span></a>
+      </nav>
+      <div id="search-form-wrap">
+        <form action="//google.com/search" method="get" accept-charset="UTF-8" class="search-form"><input type="search" name="q" class="search-form-input" placeholder="Search"><button type="submit" class="search-form-submit">&#xF002;</button><input type="hidden" name="sitesearch" value="http://example.com"></form>
+      </div>
+    </div>
+  </div>
+</header>
+
+      <div class="outer">
+        <section id="main"><article id="post-算法分析" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+  <div class="article-meta">
+    <a href="/2026/04/11/%E7%AE%97%E6%B3%95%E5%88%86%E6%9E%90/" class="article-date">
+  <time class="dt-published" datetime="2026-04-11T15:21:00.000Z" itemprop="datePublished">2026-04-11</time>
+</a>
+    
+  <div class="article-category">
+    <a class="article-category-link" href="/categories/%E7%AC%94%E8%AE%B0/">笔记</a>
+  </div>
+
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 class="p-name article-title" itemprop="headline name">
+      数据结构-笔记1
+    </h1>
+  
+
+      </header>
+    
+    <div class="e-content article-entry" itemprop="articleBody">
+      
+        <h1 id="算法分析"><a href="#算法分析" class="headerlink" title="算法分析"></a>算法分析</h1><h2 id="1-时间复杂度"><a href="#1-时间复杂度" class="headerlink" title="1.时间复杂度"></a>1.时间复杂度</h2><h3 id="计算时间复杂度"><a href="#计算时间复杂度" class="headerlink" title="计算时间复杂度"></a>计算时间复杂度</h3><p>若$ f(n) &#x3D; a_nn^m + a_{m-1}n^{m-1} + … + a_1n + a_0 $是一个m次多项式，则$ T(n) &#x3D; O(n^m) $<br>&emsp;在计算算法时间复杂度时，可以忽略所有低次幂和高次幂的系数，这样可以简化算法分析，也体现出了增长率的含义。<br>&emsp;时间复杂度等于每个语句执行时间 + 语句的执行次数，因为每个人的电脑不同，计算时间复杂度主要看语句的执行次数。</p>
+<h2 id="2-空间复杂度"><a href="#2-空间复杂度" class="headerlink" title="2.空间复杂度"></a>2.空间复杂度</h2><h2 id="3-抽象数据类型ADT-Abstract-Data-Type"><a href="#3-抽象数据类型ADT-Abstract-Data-Type" class="headerlink" title="3.抽象数据类型ADT(Abstract Data Type)"></a>3.抽象数据类型ADT(<em>Abstract Data Type</em>)</h2><h1 id="线性表"><a href="#线性表" class="headerlink" title="线性表"></a>线性表</h1><p>&emsp;线性表是n个数据元素的有限序列，其中n个数据是相同数据类型的。<br>&emsp;对线性表的几种操作：<br>&emsp;1.查找<br>&emsp;2.插入<br>&emsp;3.删除<br>&emsp;4.修改<br>&emsp;5.排序<br>&emsp;6.计数</p>
+<h1 id="顺序表"><a href="#顺序表" class="headerlink" title="顺序表"></a>顺序表</h1><p>&emsp;用一组连续的内存单元依次存储线性表的各个元素，也就是说，逻辑上相邻的元素，实际的物理存储空间也是连续的。<br>&emsp;1.创建顺序表代码演示</p>
+<figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">#<span class="keyword">include</span> <span class="string">&lt;stdio.h&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">define</span> MAXSIZE 100</span></span><br><span class="line"><span class="keyword">typedef</span> <span class="type">int</span> ElemType;</span><br><span class="line"></span><br><span class="line"><span class="keyword">typedef</span> <span class="class"><span class="keyword">struct</span> &#123;</span></span><br><span class="line">	ElemType data[MAXSIZE];</span><br><span class="line">	<span class="type">int</span> length;</span><br><span class="line">&#125;SeqList;</span><br><span class="line"></span><br><span class="line"><span class="type">void</span> <span class="title function_">initList</span><span class="params">(SeqList* L)</span><span class="comment">//L指向这个结构体</span></span><br><span class="line">&#123;</span><br><span class="line">	L-&gt;length = <span class="number">0</span>;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="type">int</span> <span class="title function_">main</span><span class="params">()</span></span><br><span class="line">&#123;</span><br><span class="line">	SeqList <span class="built_in">list</span>;</span><br><span class="line">	initList(&amp;<span class="built_in">list</span>);</span><br><span class="line">	<span class="built_in">printf</span>(<span class="string">&quot;初始化成功，目前长度占用%d\n&quot;</span>, <span class="built_in">list</span>.length);</span><br><span class="line">	<span class="built_in">printf</span>(<span class="string">&quot;目前占用内存%zu字节\n&quot;</span>, <span class="keyword">sizeof</span>(<span class="built_in">list</span>.data));</span><br><span class="line">	<span class="keyword">return</span> <span class="number">0</span>;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p>关键疑点：</p>
+<ul>
+<li>SeqList *L指的是L指向SeqList这个结构体,即这个结构体的首地址</li>
+<li>L-&gt;data是data的首地址</li>
+<li>L-&gt;data[i]是数组里的元素</li>
+<li>L-&gt;length是长度数值</li>
+</ul>
+<p>2.在顺序表尾部添加元素</p>
+<figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><span class="line"><span class="type">int</span> <span class="title function_">appendElem</span><span class="params">(SeqList* L, ElemType e)</span></span><br><span class="line">&#123;</span><br><span class="line"><span class="comment">// 1. 先判断顺序表是否已满（length &gt;= MAXSIZE 就是满了）</span></span><br><span class="line"><span class="keyword">if</span> (L-&gt;length &gt;= MAXSIZE) &#123;</span><br><span class="line">    <span class="built_in">printf</span>(<span class="string">&quot;顺序表已满\n&quot;</span>);</span><br><span class="line">    <span class="keyword">return</span> <span class="number">0</span>; <span class="comment">// 插入失败，返回0</span></span><br><span class="line">&#125;</span><br><span class="line"><span class="comment">// 2. 把新元素e放到数组的第L-&gt;length个位置（第一个空位）</span></span><br><span class="line">L-&gt;data[L-&gt;length] = e;</span><br><span class="line"><span class="comment">// 3. 元素个数+1，比如length从3变成4，标记新元素为有效</span></span><br><span class="line">L-&gt;length++;</span><br><span class="line"><span class="comment">// 4. 插入成功，返回1</span></span><br><span class="line"><span class="keyword">return</span> <span class="number">1</span>;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p>3.遍历</p>
+<figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">//遍历</span></span><br><span class="line"><span class="type">void</span> <span class="title function_">listElem</span><span class="params">(SeqList *L)</span></span><br><span class="line">&#123;</span><br><span class="line">	<span class="keyword">for</span> (<span class="type">int</span> i = <span class="number">0</span>;i &lt; L-&gt;length; i++)</span><br><span class="line">	&#123;</span><br><span class="line">		<span class="built_in">printf</span>(<span class="string">&quot;%d &quot;</span>, L-&gt;data[i]);</span><br><span class="line">	&#125;</span><br><span class="line">	<span class="built_in">printf</span>(<span class="string">&quot;\n&quot;</span>);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p>4.插入元素</p>
+<figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br></pre></td><td class="code"><pre><span class="line"><span class="type">int</span> <span class="title function_">insertElem</span><span class="params">(SeqList* L, <span class="type">int</span> pos, ElemType e)</span></span><br><span class="line">&#123;</span><br><span class="line">	<span class="keyword">if</span> (L-&gt;length &gt;= MAXSIZE)</span><br><span class="line">	&#123;</span><br><span class="line">		<span class="built_in">printf</span>(<span class="string">&quot;表已经满了\n&quot;</span>);</span><br><span class="line">		<span class="keyword">return</span> <span class="number">0</span>;</span><br><span class="line">	&#125;</span><br><span class="line"></span><br><span class="line">	<span class="keyword">if</span> (pos &lt; <span class="number">1</span> || pos &gt; L-&gt;length)</span><br><span class="line">	&#123;</span><br><span class="line">		<span class="built_in">printf</span>(<span class="string">&quot;插入的位置错误\n&quot;</span>);</span><br><span class="line">		<span class="keyword">return</span> <span class="number">0</span>;</span><br><span class="line">	&#125;</span><br><span class="line"></span><br><span class="line">	<span class="keyword">if</span> (pos &lt;= L-&gt;length)</span><br><span class="line">	&#123;</span><br><span class="line">		<span class="keyword">for</span> (<span class="type">int</span> i = L-&gt;length<span class="number">-1</span>; i &gt;= pos - <span class="number">1</span>; i--)</span><br><span class="line">		&#123;</span><br><span class="line">			L-&gt;data[i + <span class="number">1</span>] = L-&gt;data[i];</span><br><span class="line">		&#125;</span><br><span class="line">		L-&gt;data[pos - <span class="number">1</span>] = e;</span><br><span class="line">		L-&gt;length++;</span><br><span class="line">	&#125;</span><br><span class="line">	<span class="keyword">return</span> <span class="number">0</span>;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p>函数的参数分别为:插入的表，插入位置，插入数值；<br>实现逻辑：插入位置后面的数全部后移一位，在该位置插入数，表的长度加1；</p>
+
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="http://example.com/2026/04/11/%E7%AE%97%E6%B3%95%E5%88%86%E6%9E%90/" data-id="cuidnkN_x_JEF7IRP3K8cbgHg" data-title="数据结构-笔记1" class="article-share-link"><span class="fa fa-share">Share</span></a>
+      
+      
+      
+    </footer>
+  </div>
+  
+    
+<nav id="article-nav">
+  
+  
+    <a href="/2026/04/06/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E5%8D%9A%E5%AE%A2%E6%96%87%E7%AB%A0/" id="article-nav-older" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">Older</strong>
+      <div class="article-nav-title">我的第一篇博客文章</div>
+    </a>
+  
+</nav>
+
+  
+</article>
+
+
+</section>
+        
+          <aside id="sidebar">
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">Categories</h3>
+    <div class="widget">
+      <ul class="category-list"><li class="category-list-item"><a class="category-list-link" href="/categories/%E7%AC%94%E8%AE%B0/">笔记</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+
+  
+    
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">Archives</h3>
+    <div class="widget">
+      <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/04/">April 2026</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">Recent Posts</h3>
+    <div class="widget">
+      <ul>
+        
+          <li>
+            <a href="/2026/04/11/%E7%AE%97%E6%B3%95%E5%88%86%E6%9E%90/">数据结构-笔记1</a>
+          </li>
+        
+          <li>
+            <a href="/2026/04/06/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E5%8D%9A%E5%AE%A2%E6%96%87%E7%AB%A0/">我的第一篇博客文章</a>
+          </li>
+        
+          <li>
+            <a href="/2026/04/06/hello-world/">Hello World</a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+
+  
+</aside>
+        
+      </div>
+      <footer id="footer">
+  
+  <div class="outer">
+    <div id="footer-info" class="inner">
+      
+      &copy; 2026 John Doe<br>
+      Powered by <a href="https://hexo.io/" target="_blank">Hexo</a>
+    </div>
+  </div>
+</footer>
+
+    </div>
+    <nav id="mobile-nav">
+  
+    <a href="/" class="mobile-nav-link">Home</a>
+  
+    <a href="/archives" class="mobile-nav-link">Archives</a>
+  
+</nav>
+    
+
+
+<script src="/js/jquery-3.6.4.min.js"></script>
+
+
+
+  
+<script src="/fancybox/jquery.fancybox.min.js"></script>
+
+
+
+
+<script src="/js/script.js"></script>
+
+
+
+
+
+  </div>
+</body>
+</html>
